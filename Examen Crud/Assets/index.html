@@ -1,0 +1,68 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registro</title>
+  <link rel="stylesheet" href="Assets/style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<link href="https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Mozilla+Headline:wght@200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+ <!-- Firebase App ( Firebase SDK) -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <!-- Firebase Firestore -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+ 
+    <script>
+   const firebaseConfig = {
+  apiKey: "AIzaSyBKCMBz26Ya7cPFqu9q1rQ7YjVZwYdKZqs",
+  authDomain: "registro-de-personas-95304.firebaseapp.com",
+  projectId: "registro-de-personas-95304",
+  storageBucket: "registro-de-personas-95304.firebasestorage.app",
+  messagingSenderId: "187082118422",
+  appId: "1:187082118422:web:ce2373e4d2ed608e4e6c37",
+  measurementId: "G-MECETR3YLL"
+};
+  firebase.initializeApp(firebaseConfig);
+        const db = firebase.firestore();
+
+    </script>
+
+
+
+  <div style="margin: 20px;">
+  <p><input type="text" id="nombreCompleto" placeholder="Nombre completo" /></p>
+  <p><input type="text" id="edad" placeholder="Edad " /></p>
+  <p> <input type="text" id="cursoGrado" placeholder="Curso/grado " /></p>
+  <p> <input type="text" id="seccion" placeholder="Sección " /></p>
+  <p> <input type="email" id="correo" placeholder="Correo " /></p>
+  <p> <input type="number" id="promedio" placeholder="Promedio " /></p>
+  <button onclick="guardarConsola()"><i class="fas fa-save"></i> Guardar</button>
+</div>
+
+<body>
+  <h2>Registro de Alumnos</h2>
+  <body>
+  <table>
+    <thead>
+      <tr>
+        <th>Nombre completo</th>
+        <th>Edad</th>
+        <th>Curso/grado</th>
+        <th>Seccion</th>
+        <th>Correo</th>
+        <th>Promedio</th>
+      </tr>
+    </thead>
+    <tbody id="YecWk8jE08K24vqATMqH"></tbody>
+  </table>
+
+  <script src="Assets/app .js"></script>
+</body>
+</html>
+
+  
